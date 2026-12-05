@@ -1,6 +1,6 @@
 # Design: cleanup skills for the operations bucket
 
-Status: draft, not started. The first skill to build is `dead-code-sweep`.
+Status: `dead-code-sweep` is built ([overview](../skills/dead-code-sweep/README.md)). The other four are not started.
 
 ## The problem
 
@@ -165,8 +165,17 @@ ships:
 - guidance: one skill per run, stagger the schedules, and cap open cleanup PRs so
   reviewers aren't flooded
 
+## Decided while building `dead-code-sweep`
+
+- **Mode comes from the request.** "Find" or "list" runs report-only; "remove" or a
+  scheduled run applies. An unclear request runs report-only and ends by asking.
+- **Report-only is also forced** by a dirty tree or a project that isn't a git
+  repository, on top of failing checks and missing tests.
+- **The report isn't committed.** It sits at the project root for the reviewer, and the
+  pull request description carries the same evidence.
+- **Code referenced only by its own tests** is "needs a person": removing it means
+  removing tests, and the tests are the judge.
+
 ## Open questions
 
-- Should report-only mode be the default for the first run in a repository, with apply
-  mode opt-in?
 - Where does `stale-flag-cleanup` get flag state in a provider-neutral way?

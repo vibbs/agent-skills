@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orderkit"
+version = "0.3.0"
+description = "Small helpers for pricing orders and reacting to order events."
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+include = ["orderkit*"]

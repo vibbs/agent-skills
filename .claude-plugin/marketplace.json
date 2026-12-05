@@ -32,6 +32,9 @@
         "production-readiness",
         "review",
         "launch-checklist",
+        "dead-code",
+        "cleanup",
+        "tech-debt",
         "mcp",
         "fastmcp"
       ]

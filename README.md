@@ -108,6 +108,7 @@ Skills for running and maintaining a project: knowing what it needs before it sh
 
 | Preview | Skill | Description | When it triggers |
 |---|---|---|---|
+| - | [`dead-code-sweep`](docs/skills/dead-code-sweep/) | Find and remove dead code in small, reviewable steps: unused imports, unreferenced private functions, unused exports inside an application, and whole unused files. | Use when the user asks to 'remove dead code', 'clean up unused code', 'find unused functions', 'delete unused imports', 'what code is never called?', 'prune this codebase', or wants a recurring cleanup pass over code that agents have been writing. |
 | <a href="docs/skills/readiness-check/"><img src="docs/skills/readiness-check/media/preview.png" width="240" alt="readiness-check preview"></a> | [`readiness-check`](docs/skills/readiness-check/) | Review a project's production readiness by phase: work out whether it's in project setup, pre-launch, growth or scale, check what the current phase needs, and say what to skip for now. | Use when the user asks 'is this ready to launch?', 'what am I missing before going live?', 'production readiness check', 'review my app for production', 'what should I add next?', or is about to ship a vibe-coded or AI-built app to real users. |
 
 ### MCP

@@ -11,6 +11,20 @@ its `docs/skills/<name>/` page, not the block below.
 
 Skills for running and maintaining a project: knowing what it needs before it ships and as it grows, and keeping the codebase clean as it changes.
 
+### dead-code-sweep
+
+Find and remove dead code in small, reviewable steps: unused imports, unreferenced private functions, unused exports inside an application, and whole unused files.
+
+**The problem:** Agents write code quickly, and they leave the old versions behind: the helper that was replaced, the import nothing uses any more, the file from an approach that was dropped. Nobody makes time to clear it out, and it does more harm than taking up space. The next agent to read the codebase can't tell dead code from live code, so it calls the old helper, copies the abandoned pattern, and builds on something that was meant to be gone.
+
+**When it triggers:** Use when the user asks to 'remove dead code', 'clean up unused code', 'find unused functions', 'delete unused imports', 'what code is never called?', 'prune this codebase', or wants a recurring cleanup pass over code that agents have been writing.
+
+```bash
+npx skills add vibbs/agent-skills --skill dead-code-sweep
+```
+
+[Overview](skills/dead-code-sweep/) · [Source](../skills/operations/dead-code-sweep/)
+
 ### readiness-check
 
 Review a project's production readiness by phase: work out whether it's in project setup, pre-launch, growth or scale, check what the current phase needs, and say what to skip for now.

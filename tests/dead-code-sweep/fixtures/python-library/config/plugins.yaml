@@ -1,0 +1,2 @@
+# Which exporter `orderkit.loader.load_exporter` builds.
+exporter: orderkit.exporters:CsvExporter
